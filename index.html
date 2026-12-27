@@ -32,6 +32,42 @@
             }
         }
     </script>
+    <style>
+        /* Print-friendly styling so the profile exports cleanly as a resume */
+        @media print {
+            header,
+            #mobile-menu,
+            .no-print {
+                display: none !important;
+            }
+            body {
+                background: #ffffff !important;
+                color: #0f172a !important;
+            }
+            section,
+            footer {
+                padding-top: 1.25rem !important;
+                padding-bottom: 1.25rem !important;
+                break-inside: avoid;
+            }
+            .shadow-sm,
+            .shadow-xs,
+            .shadow-md {
+                box-shadow: none !important;
+            }
+            footer {
+                background: #ffffff !important;
+                color: #0f172a !important;
+                border-top: 1px solid #cbd5e1 !important;
+            }
+            footer h2,
+            footer h3,
+            footer a,
+            footer span.text-white {
+                color: #0f172a !important;
+            }
+        }
+    </style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-100 selection:text-teal-900">
 
@@ -90,7 +126,7 @@
                         V Neeta
                     </h1>
                     <p class="text-lg sm:text-xl font-medium text-teal-700">
-                        Educator &amp; Bilingual Language Specialist (English, Hindi &amp; Telugu)
+                        Educator, Bilingual Language Specialist &amp; Voice-Over Artist (English, Hindi &amp; Telugu)
                     </p>
 
                     <!-- Location & Quick Contact Badges -->
@@ -106,7 +142,7 @@
                             <svg class="w-4 h-4 text-teal-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
                             </svg>
-                            +917827913633
+                            +91 7827913633
                         </a>
                         <a href="mailto:vneeta2001@gmail.com" class="inline-flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-xl shadow-xs hover:border-teal-300 hover:text-teal-700 transition">
                             <svg class="w-4 h-4 text-teal-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -117,13 +153,16 @@
                     </div>
 
                     <!-- CTA Buttons -->
-                    <div class="flex flex-wrap gap-3 pt-3">
+                    <div class="flex flex-wrap gap-3 pt-3 no-print">
                         <a href="#projects" class="px-5 py-2.5 rounded-xl bg-teal-700 text-white font-medium text-sm hover:bg-teal-800 transition shadow-sm">
                             View Online Projects
                         </a>
                         <a href="#experience" class="px-5 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-700 font-medium text-sm hover:border-teal-400 hover:text-teal-800 transition">
                             Explore Experience
                         </a>
+                        <button type="button" onclick="window.print()" class="px-5 py-2.5 rounded-xl bg-slate-900 text-white font-medium text-sm hover:bg-slate-800 transition shadow-sm">
+                            Print / Save Resume
+                        </button>
                     </div>
                 </div>
 
@@ -170,12 +209,12 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl">
                 <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">About Me</h2>
-                <p class="text-sm font-medium text-teal-700 mt-1">Professional Summary</p>
-            </div>
-
-            <div class="mt-6 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm">
+            <div class="mt-6 bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-4">
                 <p class="text-slate-700 leading-relaxed text-base sm:text-lg">
                     Detail-oriented educator and bilingual language specialist (English &amp; Hindi) with extensive experience in structured evaluation, rubric-based grading, content review, and digital documentation. Strong foundation in analyzing comprehension, verifying factual accuracy, and providing clear, constructive feedback across diverse subjects. Seeking to leverage analytical precision, multilingual fluency, and pedagogical expertise in AI Training, Data Labeling, RLHF (Reinforcement Learning from Human Feedback), and Linguistic Quality Assurance roles.
+                </p>
+                <p class="text-slate-700 leading-relaxed text-sm sm:text-base border-t border-slate-100 pt-4">
+                    <strong class="text-slate-900">Voice-Over &amp; Broadcast Narration:</strong> Expressive RJ-style storytelling, script reading, and crisp bilingual voice-overs for short advertisements, promos, and background narration (Hindi &amp; English).
                 </p>
             </div>
         </div>
@@ -185,8 +224,8 @@
     <section id="competencies" class="py-16 sm:py-20 bg-white border-y border-slate-200">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-10">
-                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Core Competencies</h2>
-                <p class="text-sm font-medium text-teal-700 mt-1">AI Training &amp; Data Annotation</p>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Core Competencies &amp; Skills</h2>
+                <p class="text-sm font-medium text-teal-700 mt-1">AI Training, Data Annotation, Voice-Over &amp; Broadcast Narration</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -243,7 +282,7 @@
                 </div>
 
                 <!-- Competency 5 -->
-                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-teal-300 transition shadow-xs md:col-span-2 lg:col-span-1">
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:border-teal-300 transition shadow-xs">
                     <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center mb-4">
                         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
@@ -253,6 +292,23 @@
                     <p class="text-sm text-slate-600 leading-relaxed">
                         Diploma in Computer Applications (DCA); comfortable with web-based annotation tools, spreadsheets, and structured online documentation.
                     </p>
+                </div>
+
+                <!-- Competency 6: Voice-Over, Spoken Word & Broadcast Narration -->
+                <div class="bg-slate-50 border border-teal-200 rounded-2xl p-6 hover:border-teal-400 transition shadow-xs">
+                    <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center mb-4">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-base font-semibold text-slate-900 mb-2">Voice-Over, Spoken Word &amp; Broadcast Narration</h3>
+                    <ul class="text-sm text-slate-600 leading-relaxed space-y-1.5 list-disc list-inside">
+                        <li>Radio-style hosting &amp; audience engagement</li>
+                        <li>Script reading &amp; expressive delivery</li>
+                        <li>Commercial voice-over for short ads &amp; promos</li>
+                        <li>Background narration &amp; explainer voice</li>
+                        <li>Bilingual conversational storytelling (Hindi &amp; English)</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -372,59 +428,59 @@
                 <!-- DCA -->
                 <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 shadow-xs">
                     <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-200 text-slate-700 mb-3">Certification</span>
-                    <h3 class="text-base font-bold text-slate-900">Diploma in Computer Applications (DCA)</h3>
-                    <p class="text-sm text-slate-600 mt-1">Computer Literacy &amp; Digital Workflows</p>
-                </div>
-
-                <!-- NCC -->
-                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 shadow-xs">
-                    <span class="inline-block text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-200 text-slate-700 mb-3">Certification</span>
-                    <h3 class="text-base font-bold text-slate-900">N.C.C. Certificate – "C"</h3>
-                    <p class="text-sm text-slate-600 mt-1">National Cadet Corps</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== ONLINE PROJECTS (COMING SOON) ==================== -->
+    <!-- ==================== ONLINE PROJECTS ==================== -->
     <section id="projects" class="py-16 sm:py-20 bg-slate-50">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mb-10">
                 <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Online Projects</h2>
                 <p class="text-sm font-medium text-teal-700 mt-1">Portfolio &amp; Future Additions</p>
                 <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
-                    Various online projects—such as AI Training &amp; RLHF tasks, Hindi/English Q&amp;A Review, and Content Evaluation portfolios—will be added here soon.
+                    Published creative work and upcoming online projects—such as spoken-word performances, AI Training &amp; RLHF tasks, Hindi/English Q&amp;A Review, and Content Evaluation portfolios.
                 </p>
             </div>
 
             <!-- 
                 EDIT GUIDE: 
-                To add a new project later, replace the title, badge text, description, 
-                and link inside any of the cards below. 
+                To add a new project later, duplicate or edit any card below to update 
+                the badge, title, metadata, description, and link. 
             -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Featured Project Card: Poem - Ulta Chashma -->
+                <article class="bg-white border border-teal-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:border-teal-400 transition md:col-span-2">
+                    <div>
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                            <span class="px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold">
+                                Featured &bull; Script Reading &amp; Spoken Word
+                            </span>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Project Card 1 -->
-                <div class="bg-white border-2 border-dashed border-slate-300 rounded-2xl p-6 flex flex-col justify-between hover:border-teal-400 transition">
+                <!-- Featured YouTube Project Card -->
+                <article class="bg-white border border-teal-200 rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:border-teal-400 transition">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <span class="px-2.5 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-xs font-semibold">
-                                Coming Soon
+                            <span class="px-2.5 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold">
+                                Featured Video
                             </span>
-                            <span class="text-xs font-medium text-slate-400">#01</span>
+                            <span class="text-xs font-medium text-slate-400">2020-04-24</span>
                         </div>
-                        <h3 class="text-lg font-bold text-slate-900 mb-2">
-                            Project 1: AI Training &amp; RLHF – Coming Soon
+                        <h3 class="text-lg font-bold text-slate-900 mb-1">
+                            Poem – Ulta Chashma (उल्टा चश्मा)
                         </h3>
+                        <p class="text-xs font-medium text-teal-700 mb-3">
+                            Channel: art of exploring &middot; Written by Neeta Mukesh Rao
+                        </p>
                         <p class="text-sm text-slate-600 leading-relaxed">
-                            Placeholder for upcoming AI response evaluation, prompt-writing, and human feedback annotation projects.
+                            Script reading, RJ-style expressive delivery, and communicating thoughts directly to the public through spoken word.
                         </p>
                     </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-medium text-slate-400">
-                        Link &amp; details will be updated here
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <a href="http://www.youtube.com/watch?v=MjchznxFDLg" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-teal-700 hover:text-teal-900 underline underline-offset-4">
+                            Watch on YouTube &rarr;
+                        </a>
+                        <span class="text-xs text-slate-400">#01</span>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project Card 2 -->
+                <!-- Project Card 2 (Placeholder) -->
                 <div class="bg-white border-2 border-dashed border-slate-300 rounded-2xl p-6 flex flex-col justify-between hover:border-teal-400 transition">
                     <div>
                         <div class="flex items-center justify-between mb-4">
@@ -434,10 +490,10 @@
                             <span class="text-xs font-medium text-slate-400">#02</span>
                         </div>
                         <h3 class="text-lg font-bold text-slate-900 mb-2">
-                            Project 2: Bilingual Q&amp;A Review – Coming Soon
+                            Project 2: Commercial Voice-Over &amp; Ad Reels – Coming Soon
                         </h3>
                         <p class="text-sm text-slate-600 leading-relaxed">
-                            Placeholder for upcoming Hindi &amp; English question-answer quality assurance, translation, and rubric grading work.
+                            Placeholder for upcoming short advertisement voice-overs, promo reads, and Hindi/English background narration samples.
                         </p>
                     </div>
                     <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-medium text-slate-400">
@@ -445,7 +501,7 @@
                     </div>
                 </div>
 
-                <!-- Project Card 3 -->
+                <!-- Project Card 3 (Placeholder) -->
                 <div class="bg-white border-2 border-dashed border-slate-300 rounded-2xl p-6 flex flex-col justify-between hover:border-teal-400 transition">
                     <div>
                         <div class="flex items-center justify-between mb-4">
@@ -455,10 +511,10 @@
                             <span class="text-xs font-medium text-slate-400">#03</span>
                         </div>
                         <h3 class="text-lg font-bold text-slate-900 mb-2">
-                            Project 3: Web &amp; Digital Content – Coming Soon
+                            Project 3: AI Training &amp; Bilingual Q&amp;A – Coming Soon
                         </h3>
                         <p class="text-sm text-slate-600 leading-relaxed">
-                            Placeholder for upcoming structured digital learning materials, content evaluation portfolios, and web documentation.
+                            Placeholder for upcoming RLHF evaluations, rubric-based grading portfolios, and structured digital content projects.
                         </p>
                     </div>
                     <div class="mt-6 pt-4 border-t border-slate-100 text-xs font-medium text-slate-400">
@@ -487,7 +543,7 @@
                     <ul class="space-y-2 text-sm">
                         <li>Indirapuram, Ghaziabad (U.P.)</li>
                         <li>
-                            Phone: <a href="tel:+917827913633" class="text-white hover:text-teal-300 transition">+917827913633</a>
+                            Phone: <a href="tel:+917827913633" class="text-white hover:text-teal-300 transition">+91 7827913633</a>
                         </li>
                         <li>
                             Email: <a href="mailto:vneeta2001@gmail.com" class="text-white hover:text-teal-300 transition">vneeta2001@gmail.com</a>
